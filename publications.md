@@ -1,12 +1,17 @@
 ---
 layout: page
 title: Publications
-subtitle: Selected peer-reviewed articles and granted patents.
+subtitle: Peer-reviewed publications and granted patents.
 permalink: /publications/
 ---
 
-<section class="section">
-  <h2>Peer-reviewed articles</h2>
+<nav class="page-jump" aria-label="On this page">
+  <a href="#peer-reviewed">Peer-reviewed publications</a>
+  <a href="#patents">Patents</a>
+</nav>
+
+<section class="section section-major" id="peer-reviewed">
+  <h2>Peer-Reviewed Publications (Selected)</h2>
   {% for p in site.data.publications %}
   <div class="pub">
     <div class="pub-year">{{ p.year }}</div>
@@ -29,8 +34,8 @@ permalink: /publications/
   {% endfor %}
 </section>
 
-<section class="section">
-  <h2>Patents (granted)</h2>
+<section class="section section-major" id="patents">
+  <h2>Patents</h2>
   {% for p in site.data.patents %}
   <div class="pub">
     <div class="pub-year">{{ p.year }}</div>

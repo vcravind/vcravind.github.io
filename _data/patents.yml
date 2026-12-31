@@ -1,6 +1,13 @@
 # Granted patents. Listed reverse-chronologically.
 # Each entry: year, title, inventors, venue (granted date + assignee), links.
 
+- year: 2026
+  title: "Method and System for Detecting Lateral Driving Behavior"
+  authors: "Sakshi Chandra, Vishal Cholapadi Ravindra"
+  venue: "Granted Nov. 2026 · Assignee: Intuit (originally Zendrive)."
+  links:
+    pdf: "https://patents.google.com/patent/US12798590B2/en"
+
 - year: 2020
   title: "System and Method for Optimal Operation of Wind Farms"
   authors: "Akshay Krishnamurty Ambekar, Vishal Cholapadi Ravindra, Benoit Philippe Petitjean, Kalpit Vikrambhai Desai"
