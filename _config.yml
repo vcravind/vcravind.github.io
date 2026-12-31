@@ -58,6 +58,11 @@ defaults:
       type: "pages"
     values:
       layout: "page"
+  # Google Search Console verification file: keep it out of the sitemap
+  - scope:
+      path: "google88491166953ad2e9.html"
+    values:
+      sitemap: false
 
 # Plugins enabled on GitHub Pages
 plugins:
