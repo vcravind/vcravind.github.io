@@ -1,6 +1,9 @@
-# Projects — featured work, code, demos.
+# Research page entries. Entries are grouped by area, in the order areas first appear.
+# Each entry: title, area, year, description, meta, links (paper, patent, code, demo, docs; all optional).
 
 - title: "Shapley-Based Sensor Importance for Maneuvering Target Tracking"
+  area: "Sensor Fusion and Tracking"
+  year: 2026
   description: >-
     Which sensors matter most while tracking a maneuvering target via interacting
     multiple model (IMM) estimators? This work uses Shapley values to measure
@@ -11,23 +14,27 @@
   meta: "Under review"
 
 - title: "Sensor Importance towards Observability Degree via Shapley Values"
+  area: "Sensor Fusion and Tracking"
+  year: 2025
   description: >-
     Observability is often treated as a yes/no check in Kalman filter design.
     This paper instead looks at how observable the states are via commonly used
     observability degree measures and uses Shapley values from cooperative game
     theory to quantify each sensor's exact expected contribution towards the
     chosen measure.
-  meta: "Indian Control Conference, 2025 · Python code available upon request"
+  meta: "Indian Control Conference · Python code available upon request"
   links:
     paper: "https://arxiv.org/abs/2511.06409"
 
 - title: "Projectile Identification and Impact Point Prediction"
+  area: "Sensor Fusion and Tracking"
+  year: 2010
   description: >-
     A multiple-model tracker that uses radar measurements from the first part
     of a projectile's flight to identify its type (fin- or spin-stabilized) and
     predict its impact point. In simulations with mortar and howitzer
     trajectories, it identifies the projectile with high probability and
     predicts the impact point accurately.
-  meta: "IEEE TAES, 2010 · with Y. Bar-Shalom and P. Willett · MATLAB code available upon request"
+  meta: "IEEE TAES · with Y. Bar-Shalom and P. Willett · MATLAB code available upon request"
   links:
     paper: "https://doi.org/10.1109/TAES.2010.5595610"

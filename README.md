@@ -10,7 +10,7 @@ built to be hosted for free on GitHub Pages.
 ├── _config.yml              ← site-wide settings (edit your name, links, etc.)
 ├── _data/
 │   ├── publications.yml     ← edit to add papers
-│   └── projects.yml         ← edit to add projects
+│   └── projects.yml         ← edit to add research entries
 ├── _includes/               ← header, footer, head — small reusable bits
 ├── _layouts/                ← page templates
 ├── _posts/                  ← blog posts (new ones go here)
@@ -18,7 +18,7 @@ built to be hosted for free on GitHub Pages.
 ├── assets/img/              ← images (replace profile-placeholder.svg with your photo)
 ├── index.html               ← About / home page
 ├── publications.md          ← Publications page
-├── projects.md              ← Projects page
+├── projects.md              ← Research page
 ├── blog.html                ← Blog listing page
 ├── cv.md                    ← CV page
 ├── contact.md               ← Contact page
@@ -92,7 +92,7 @@ Then edit:
 
 - `index.html` — your bio, news, recent writing
 - `_data/publications.yml` — your papers
-- `_data/projects.yml` — your projects
+- `_data/projects.yml` — your research entries
 - `cv.md` — your CV
 - `contact.md` — your contact info
 - `assets/img/profile-placeholder.svg` — replace with your photo (`profile.jpg`),

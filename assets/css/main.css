@@ -229,6 +229,7 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
 .pub .pub-year { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); padding-top: 0.15rem; }
 .pub .pub-title { font-weight: 600; color: var(--ink); margin: 0 0 0.2rem; }
 .pub .pub-authors { font-style: italic; color: var(--ink-soft); margin: 0 0 0.2rem; font-size: 0.95rem; }
+.pub .pub-summary { color: var(--ink-soft); margin: 0 0 0.35rem; font-size: 0.95rem; }
 .pub .pub-venue { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin: 0; }
 .pub .pub-links { font-family: var(--sans); font-size: 0.82rem; margin-top: 0.4rem; }
 .pub .pub-links a { margin-right: 0.8rem; }
@@ -236,27 +237,6 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
 @media (max-width: 600px) {
   .pub { grid-template-columns: 1fr; gap: 0.4rem; }
 }
-
-/* ---------- Project cards ---------- */
-.projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-  margin: 2rem 0;
-}
-.project {
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 1.2rem 1.3rem;
-  background: var(--bg);
-  transition: border-color 120ms, transform 120ms;
-}
-.project:hover { border-color: var(--accent); }
-.project h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
-.project p { margin: 0 0 0.6rem; font-size: 0.95rem; color: var(--ink-soft); }
-.project .meta { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
-.project .links { font-family: var(--sans); font-size: 0.85rem; margin-top: 0.6rem; }
-.project .links a { margin-right: 0.7rem; }
 
 /* ---------- Blog list ---------- */
 .post-list { list-style: none; padding: 0; margin: 0; }
