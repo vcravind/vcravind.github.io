@@ -9,7 +9,7 @@
     pdf: "https://arxiv.org/abs/2511.06409"
 
 - year: 2012
-  title: "A Cardinality Preserving Multitarget Multi-Bernoulli Tracker"
+  title: "A Cardinality Preserving Multitarget Multi-Bernoulli RFS Tracker"
   authors: "V.C. Ravindra, L. Svensson, L. Hammarstrand and M. Morelande"
   venue: "15th International Conference on Information Fusion, Singapore, Jul. 2012."
   links:
@@ -37,7 +37,7 @@
     paper: "https://doi.org/10.1109/TAES.2010.5595610"
 
 - year: 2009
-  title: "Aim Identification of Missiles Using a Minimal Parameter Set"
+  title: "Aim Identification of Missiles with a Minimal Parameter Set"
   authors: "V.C. Ravindra, Y. Bar-Shalom and S. Gottesman"
   venue: "IEEE Transactions on Aerospace and Electronic Systems, Vol. 45, No. 1, pp. 405–414, Jan. 2009."
   links:
