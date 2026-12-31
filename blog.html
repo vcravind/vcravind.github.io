@@ -27,20 +27,24 @@ permalink: /blog/
 </p>
 {% endif %}
 
-{% if site.data.articles %}
-<ul class="post-list">
-  {% for article in site.data.articles %}
-  <li>
-    <span class="pl-date">{{ article.date | date: "%b %-d, %Y" }}</span>
-    <div>
-      <h3 class="pl-title"><a href="{{ article.url }}">{{ article.title }}</a></h3>
-      <p class="pl-excerpt">{{ article.summary }}</p>
-      <p class="pl-meta">{{ article.meta }}</p>
-    </div>
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
+{% assign sections = site.data.articles | group_by: "section" %}
+{% for section in sections %}
+<section class="section section-major">
+  <h2>{{ section.name }}</h2>
+  <ul class="post-list">
+    {% for article in section.items %}
+    <li>
+      <span class="pl-date">{{ article.date | date: "%b %-d, %Y" }}</span>
+      <div>
+        <h3 class="pl-title"><a href="{{ article.url }}">{{ article.title }}</a></h3>
+        <p class="pl-excerpt">{{ article.summary }}</p>
+        <p class="pl-meta">{{ article.meta }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
 
 <p>
   You can find more of my writing on
