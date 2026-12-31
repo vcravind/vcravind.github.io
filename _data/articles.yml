@@ -1,0 +1,12 @@
+# Articles published elsewhere (e.g. Medium), shown on the Blog page. Newest first.
+# Each entry: title, date, url, summary, meta (where it appeared, co-authors).
+
+- title: "Driver Fingerprinting: Using Machine Learning to Identify Patterns in Driving Behaviour"
+  date: 2020-10-14
+  url: "https://medium.com/zendrive-tech/driver-fingerprinting-using-machine-learning-to-identify-patterns-in-driving-behaviour-3ed4a72aa0bc"
+  summary: >-
+    Can a phone tell whether you are driving or just a passenger? This
+    proof of concept uses smartphone sensor fusion and a two-stage machine
+    learning model to learn a driver's style of braking, accelerating and
+    turning, and uses that "fingerprint" to classify each trip.
+  meta: "Zendrive Engineering on Medium · with A. Vaish, A. Chakraborty and S. Chandra"

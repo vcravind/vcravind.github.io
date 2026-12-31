@@ -25,10 +25,25 @@ permalink: /blog/
 <p style="margin-top:2.5rem; font-family:var(--sans); font-size:0.9rem; color:var(--muted);">
   Subscribe via <a href="{{ '/feed.xml' | relative_url }}">RSS</a>.
 </p>
-{% else %}
+{% endif %}
+
+{% if site.data.articles %}
+<ul class="post-list">
+  {% for article in site.data.articles %}
+  <li>
+    <span class="pl-date">{{ article.date | date: "%b %-d, %Y" }}</span>
+    <div>
+      <h3 class="pl-title"><a href="{{ article.url }}">{{ article.title }}</a></h3>
+      <p class="pl-excerpt">{{ article.summary }}</p>
+      <p class="pl-meta">{{ article.meta }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
 <p>
-  Posts will be shared here soon. In the meantime, you can find my recent writing on
+  You can find more of my writing on
   <a href="https://substack.com/@vishalcholapadiravindra">Substack</a>
   and <a href="https://functor.network/user/3019/entries">functor.network</a>.
 </p>
-{% endif %}

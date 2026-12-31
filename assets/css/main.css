@@ -261,6 +261,7 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
 .post-list .pl-title a { color: var(--ink); border-bottom: none; }
 .post-list .pl-title a:hover { color: var(--accent); }
 .post-list .pl-excerpt { font-size: 0.95rem; color: var(--ink-soft); margin: 0.2rem 0 0; }
+.post-list .pl-meta { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin: 0.35rem 0 0; }
 
 @media (max-width: 600px) {
   .post-list li { grid-template-columns: 1fr; gap: 0.3rem; }
