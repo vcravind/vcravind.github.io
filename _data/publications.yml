@@ -22,6 +22,13 @@
   links:
     paper: "https://ieeexplore.ieee.org/document/6290563"
 
+- year: 2011
+  title: "Extended Kalman Filter vs. Error State Kalman Filter for Aircraft Attitude Estimation"
+  authors: "V.K. Madyastha, V.C. Ravindra, S. Mallikarjunan and A. Goyal"
+  venue: "AIAA Guidance, Navigation, and Control Conference, Portland, OR, Aug. 2011."
+  links:
+    paper: "https://doi.org/10.2514/6.2011-6615"
+
 - year: 2010
   title: "Feature-Aided Tracking of Ground Vehicles Using Passive Acoustic Sensor Arrays"
   authors: "V.C. Ravindra, Y. Bar-Shalom and T. Damarla"
