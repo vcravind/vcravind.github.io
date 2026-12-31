@@ -76,7 +76,7 @@ permalink: /cv/
       <strong>Ph.D., Electrical Engineering</strong>
       <span class="cv-where">
         University of Connecticut, Storrs, CT, USA. Advisor:
-        <a href="https://www.ee.uconn.edu/yaakov-bar-shalom/">Prof. Yaakov Bar-Shalom</a>.
+        <a href="https://en.wikipedia.org/wiki/Yaakov_Bar-Shalom">Prof. Yaakov Bar-Shalom</a>.
         Specialization: multi-sensor data fusion and target tracking.
       </span>
     </div>
