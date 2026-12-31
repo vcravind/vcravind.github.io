@@ -219,6 +219,7 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
 
 /* Larger section headings and jump links (publications page) */
 .section-major { margin: 3.5rem 0; scroll-margin-top: 1.5rem; }
+.section-major + .section-major { margin-top: 6rem; }
 .section-major > h2 {
   font-family: var(--serif);
   font-size: 1.5rem;
@@ -228,8 +229,7 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
   color: var(--ink);
   border-bottom: 2px solid var(--ink);
 }
-.page-jump { font-family: var(--sans); font-size: 0.9rem; }
-.page-jump a { margin-right: 1.4rem; }
+.page-jump { display: flex; flex-wrap: wrap; gap: 0.6rem 3rem; font-family: var(--sans); font-size: 0.9rem; }
 
 /* ---------- Publication entries ---------- */
 .pub {
