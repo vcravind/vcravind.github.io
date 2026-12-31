@@ -17,7 +17,7 @@ permalink: /cv/
   <div class="cv-row">
     <div class="cv-when">Jul 2024 – present</div>
     <div class="cv-what">
-      <strong>Staff Data Scientist, Intuit Credit Karma</strong>
+      <strong>Senior Staff AI Scientist, Intuit Credit Karma</strong>
       <span class="cv-where">Bangalore, India. Joined via Intuit's
         <a href="https://investors.intuit.com/news-events/press-releases/detail/1196/intuit-to-acquire-technology-from-zendrive">acquisition of Zendrive's technology</a>.
         Improving financial product and action recommendation systems for the Data
