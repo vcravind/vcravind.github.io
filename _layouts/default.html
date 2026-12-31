@@ -9,5 +9,15 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  <script>
+    // Open links to other sites, and PDFs, in a new tab. Links within this site stay in the same tab.
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      var external = /^https?:$/.test(a.protocol) && a.host !== location.host;
+      if (external || /\.pdf$/i.test(a.pathname)) {
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
+    });
+  </script>
 </body>
 </html>
