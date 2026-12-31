@@ -1,19 +1,32 @@
 # Projects — featured work, code, demos.
 
-- title: "Shapley Observability — sensor importance code"
+- title: "Shapley-Based Sensor Importance for Maneuvering Target Tracking"
   description: >-
-    Source code accompanying my 2025 ICC paper, "Sensor Importance towards
-    Observability Degree via Shapley Values."
-  meta: "Python"
+    Which sensors matter most when a target maneuvers? This work uses Shapley
+    values to score each sensor on two objectives: how much it improves the
+    state estimate, and how well it helps tell competing motion models apart.
+    In a simulated radar tracking scenario, range and bearing contribute most
+    to state estimation, while Doppler dominates mode discrimination.
+  meta: "Under review"
+
+- title: "Sensor Importance towards Observability Degree via Shapley Values"
+  description: >-
+    Observability is often treated as a yes/no check in Kalman filter design.
+    This paper instead looks at how observable the states are via commonly used
+    observability degree measures and uses Shapley values from cooperative game
+    theory to quantify each sensor's exact expected contribution towards the
+    chosen measure.
+  meta: "Indian Control Conference, 2025 · Python code available upon request"
   links:
-    code: "https://github.com/vcravind/shapley-observability"
     paper: "https://arxiv.org/abs/2511.06409"
 
-- title: "Impact Point Prediction — original MATLAB source"
+- title: "Projectile Identification and Impact Point Prediction"
   description: >-
-    Original MATLAB implementation accompanying our 2010 IEEE TAES paper on
-    projectile identification and impact point prediction.
-  meta: "MATLAB · with Y. Bar-Shalom and P. Willett"
+    A multiple-model tracker that uses radar measurements from the first part
+    of a projectile's flight to identify its type (fin- or spin-stabilized) and
+    predict its impact point. In simulations with mortar and howitzer
+    trajectories, it identifies the projectile with high probability and
+    predicts the impact point accurately.
+  meta: "IEEE TAES, 2010 · with Y. Bar-Shalom and P. Willett · MATLAB code available upon request"
   links:
-    code: "https://github.com/vcravind/impact_point_prediction"
-    paper: "https://docs.google.com/open?id=0B3po0crSQfq7YjlkMzAzNmEtNTc5Ny00MDcyLTgwMGQtYTNhYzU0MmQxOGRi"
+    paper: "https://doi.org/10.1109/TAES.2010.5595610"
