@@ -16,6 +16,7 @@ permalink: /publications/
       <p class="pub-venue">{{ p.venue }}</p>
       {% if p.links %}
       <p class="pub-links">
+        {% if p.links.paper %}<a href="{{ p.links.paper }}">Paper</a>{% endif %}
         {% if p.links.pdf %}<a href="{{ p.links.pdf }}">PDF</a>{% endif %}
         {% if p.links.code %}<a href="{{ p.links.code }}">Code</a>{% endif %}
         {% if p.links.slides %}<a href="{{ p.links.slides }}">Slides</a>{% endif %}
