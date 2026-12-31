@@ -22,7 +22,3 @@ permalink: /projects/
   </div>
   {% endfor %}
 </div>
-
-<p style="margin-top:2rem; font-family:var(--sans); font-size:0.9rem; color:var(--muted);">
-  Edit <code>_data/projects.yml</code> to add or update projects.
-</p>
