@@ -1,5 +1,46 @@
-# Articles published elsewhere (e.g. Medium), shown on the Blog page. Newest first.
+# Articles published elsewhere (e.g. Substack, functor.network, Medium), shown on the Blog page. Newest first.
 # Each entry: title, date, url, summary, meta (where it appeared, co-authors).
+
+- title: "Observability Matrix Derivation for Nonlinear Systems"
+  date: 2025-05-29
+  url: "https://functor.network/user/3019/entry/1130"
+  summary: >-
+    Works from the linear observability condition to the nonlinear one, using Lie
+    derivatives to build the observability matrix step by step.
+  meta: "functor.network"
+
+- title: "Bounds on the Euclidean Distance Between Two Probability Mass Functions"
+  date: 2025-05-29
+  url: "https://functor.network/user/3019/entry/1129"
+  summary: >-
+    A short proof that the Euclidean distance between any two probability mass
+    functions always lies within fixed bounds.
+  meta: "functor.network"
+
+- title: "Observability of Nonlinear State Space Systems: A Derivation"
+  date: 2024-03-10
+  url: "https://vishalcholapadiravindra.substack.com/p/observability-of-nonlinear-state"
+  summary: >-
+    A technical note deriving when a nonlinear system is observable, and how that
+    condition connects to the familiar observability matrix of a linear system.
+  meta: "Substack"
+
+- title: "Acceleration in Rotating Reference Frames"
+  date: 2024-01-11
+  url: "https://vishalcholapadiravindra.substack.com/p/acceleration-in-rotating-reference"
+  summary: >-
+    Why rotating a velocity or acceleration vector into another frame is not
+    enough, with an exact derivation that accounts for the inertial forces a
+    rotating frame introduces.
+  meta: "Substack"
+
+- title: "Precision or FPR?"
+  date: 2023-07-28
+  url: "https://vishalcholapadiravindra.substack.com/p/the-precision-vs-fpr-debate"
+  summary: >-
+    How to choose between precision and false positive rate when evaluating a
+    classifier, with worked examples showing how class imbalance affects each.
+  meta: "Substack"
 
 - title: "Driver Fingerprinting: Using Machine Learning to Identify Patterns in Driving Behaviour"
   date: 2020-10-14
