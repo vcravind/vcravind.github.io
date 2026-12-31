@@ -2,11 +2,12 @@
 
 - title: "Shapley-Based Sensor Importance for Maneuvering Target Tracking"
   description: >-
-    Which sensors matter most when a target maneuvers? This work uses Shapley
-    values to score each sensor on two objectives: how much it improves the
-    state estimate, and how well it helps tell competing motion models apart.
-    In a simulated radar tracking scenario, range and bearing contribute most
-    to state estimation, while Doppler dominates mode discrimination.
+    Which sensors matter most while tracking a maneuvering target via interacting
+    multiple model (IMM) estimators? This work uses Shapley values to measure
+    each sensor's importance on two objectives: how much it impacts tracking
+    performance and how well it helps tell competing motion models apart during
+    maneuvers. It then consolidates the two via a single multi-objective
+    framework.
   meta: "Under review"
 
 - title: "Sensor Importance towards Observability Degree via Shapley Values"
